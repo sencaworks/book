@@ -1,30 +1,35 @@
-/* Senca Books "Cẩm nang": theme toggle + mobile menu (~1 KB). The theme init runs inline in <head>. */
+/* Theme preference and dismissal for the native mobile menu. */
 (function () {
-  var root = document.documentElement;
-  var toggle = document.querySelector("[data-theme-toggle]");
+  const root = document.documentElement;
+  const toggles = document.querySelectorAll('[data-theme-toggle]');
   function dark() {
-    var t = root.getAttribute("data-theme");
-    return t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    const theme = root.getAttribute('data-theme');
+    return theme ? theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
   }
-  if (toggle) {
-    toggle.setAttribute("aria-pressed", dark());
-    toggle.onclick = function () {
-      var n = dark() ? "light" : "dark";
-      root.setAttribute("data-theme", n);
-      try { localStorage.setItem("theme", n); } catch (e) {}
-      toggle.setAttribute("aria-pressed", dark());
-    };
+  function updateToggles() {
+    for (const toggle of toggles) toggle.setAttribute('aria-pressed', String(dark()));
   }
-  var b = document.querySelector("[data-menu-button]");
-  var p = document.getElementById("mobile-panel");
-  if (b && p) {
-    b.onclick = function () {
-      var o = b.getAttribute("aria-expanded") === "true";
-      b.setAttribute("aria-expanded", !o);
-      p.hidden = o;
-    };
-    document.onkeydown = function (e) {
-      if (e.key === "Escape" && !p.hidden) { p.hidden = true; b.setAttribute("aria-expanded", "false"); b.focus(); }
-    };
+  for (const toggle of toggles) {
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+      const next = dark() ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch {}
+      updateToggles();
+    });
+  }
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', updateToggles);
+  updateToggles();
+
+  for (const menu of document.querySelectorAll('[data-mobile-menu]')) {
+    menu.querySelector('.mobile-panel').addEventListener('click', (event) => {
+      if (event.target.closest('a[href]')) menu.open = false;
+    });
+    menu.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
   }
 })();
