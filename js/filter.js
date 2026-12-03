@@ -1,71 +1,49 @@
-/* Progressive enhancement. Without JS: cluster chips are links to /cam-nang/<cum>/, search goes to /tim-kiem/. */
+/* Thư viện vẫn hiện đầy đủ khi không có JavaScript. */
 (function () {
-  function norm(s) {
-    return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d");
-  }
+  const form = document.getElementById('doc-filters');
+  if (!form) return;
 
-  /* Blog home: chips become aria-pressed buttons that filter the grid in place. */
-  var links = document.querySelectorAll("a[data-filter-chip]");
-  var cards = document.querySelectorAll("[data-card]");
-  if (links.length && cards.length) {
-    var current = "all";
-    var status = document.getElementById("filter-status");
-    var empty = document.getElementById("filter-empty");
-    var input = document.querySelector("[data-card-search]");
-    var chips = [];
-    var apply = function () {
-      var q = input ? norm(input.value.trim()) : "";
-      var n = 0;
-      cards.forEach(function (c) {
-        var ok = (current === "all" || c.getAttribute("data-cluster") === current) && (!q || norm(c.textContent).indexOf(q) !== -1);
-        c.hidden = !ok;
-        if (ok) n++;
-      });
-      if (empty) empty.hidden = n !== 0;
-      if (status) status.textContent = n ? "Đang hiển thị " + n + " bài." : "Không có bài phù hợp.";
-    };
-    links.forEach(function (a) {
-      var b = document.createElement("button");
-      b.type = "button";
-      b.className = a.className;
-      b.textContent = a.textContent;
-      b.setAttribute("data-filter-chip", a.getAttribute("data-filter-chip"));
-      b.setAttribute("aria-pressed", a.hasAttribute("aria-current"));
-      a.parentNode.replaceChild(b, a);
-      chips.push(b);
-      b.onclick = function () {
-        current = b.getAttribute("data-filter-chip");
-        chips.forEach(function (c) { c.setAttribute("aria-pressed", c === b); });
-        apply();
-      };
-    });
-    if (input) {
-      input.oninput = apply;
-      input.form.onsubmit = function (e) { e.preventDefault(); apply(); };
+  const type = document.getElementById('f-type');
+  const status = document.getElementById('f-status');
+  const query = document.getElementById('f-q');
+  const count = document.getElementById('doc-status');
+  const empty = document.getElementById('doc-empty');
+  const list = document.getElementById('doc-list');
+
+  const normalize = (text) => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd');
+  const docs = Array.from(list.querySelectorAll('[data-doc]'), (card) => ({
+    card,
+    text: normalize(card.dataset.search),
+  }));
+  if (!docs.length) return;
+
+  function filter() {
+    const term = normalize(query.value.trim());
+    let matches = 0;
+    for (const { card, text } of docs) {
+      const visible = (!type.value || card.dataset.type === type.value)
+        && (!status.value || card.dataset.status === status.value)
+        && text.includes(term);
+      card.hidden = !visible;
+      if (visible) matches++;
     }
+    count.textContent = `${matches} văn bản`;
+    list.hidden = matches === 0;
+    empty.hidden = matches !== 0;
   }
 
-  /* Law library filters. */
-  var docs = document.querySelectorAll("[data-doc]");
-  if (docs.length) {
-    var t = document.getElementById("f-type");
-    var s = document.getElementById("f-status");
-    var q = document.getElementById("f-q");
-    var out = document.getElementById("doc-status");
-    var none = document.getElementById("doc-empty");
-    var run = function () {
-      var k = norm(q.value.trim());
-      var n = 0;
-      docs.forEach(function (d) {
-        var ok = (!t.value || d.getAttribute("data-type") === t.value) && (!s.value || d.getAttribute("data-status") === s.value) && (!k || norm(d.textContent).indexOf(k) !== -1);
-        d.hidden = !ok;
-        if (ok) n++;
-      });
-      none.hidden = n !== 0;
-      out.textContent = n + " văn bản";
-    };
-    t.onchange = s.onchange = run;
-    q.oninput = run;
-    q.form.onsubmit = function (e) { e.preventDefault(); run(); };
-  }
+  type.addEventListener('change', filter);
+  status.addEventListener('change', filter);
+  query.addEventListener('input', filter);
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    filter();
+  });
+  empty.querySelector('button').addEventListener('click', () => {
+    form.reset();
+    filter();
+    query.focus();
+  });
+  form.hidden = false;
+  filter();
 })();
