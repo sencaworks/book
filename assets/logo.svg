@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Senca Works">
+  <title>Senca Works</title>
+  <rect width="512" height="512" rx="112" fill="#0a66c2"/>
+  <g fill="none" stroke="#fff" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" transform="translate(-6 0)">
+    <path d="M232 190C232 160 196 150 166 150C126 150 100 170 100 204C100 242 148 252 176 264C206 277 238 289 238 322C238 352 210 364 172 364C134 364 104 350 98 318"/>
+    <path d="M282 152L308 362L354 226L400 362L426 152"/>
+  </g>
+</svg>

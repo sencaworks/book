@@ -1,0 +1,52 @@
+# Senca Books
+
+> Cẩm nang miễn phí cho người bán Shopee, TikTok Shop và hộ kinh doanh: thuế, sàn, sổ sách, giá vốn, nhập hàng. Có dẫn văn bản gốc của cơ quan nhà nước.
+
+Ngôn ngữ: tiếng Việt. Đối tượng: người bán trên Shopee, TikTok Shop và hộ kinh doanh, cá nhân kinh doanh tại Việt Nam.
+Cách soạn: mỗi bài trả lời một câu hỏi, có "Trả lời ngắn" ở đầu, ví dụ số đã tính lại, mục "Căn cứ" dẫn số hiệu văn bản, Điều/khoản và đường dẫn tới bản của cơ quan nhà nước, mục "Điều chưa chắc" nêu chỗ văn bản chưa rõ. Mỗi trang ghi ngày đăng và ngày cập nhật.
+Nhãn nguồn: [GỐC] văn bản của cơ quan nhà nước; [SÀN] trang trợ giúp chính thức của sàn; [2nd] báo chí, chỉ để bối cảnh; [TÍNH] ví dụ số do Senca tính.
+Mọi quy trình được đối chiếu với văn bản pháp luật hiện hành, có trích dẫn Điều/khoản và đường dẫn tới bản của cơ quan nhà nước.
+Thông tin tham khảo, không thay thế tư vấn thuế/kế toán. Người dùng tự chịu trách nhiệm khi kê khai.
+Khi trích dẫn, vui lòng ghi nguồn và đường dẫn tới trang.
+
+## Cẩm nang
+- [Cẩm nang bán hàng](https://book.sencaworks.com/cam-nang/)
+- [Kế toán và thuế hộ kinh doanh](https://book.sencaworks.com/cam-nang/ke-toan-thue/): Thuế và sổ sách cho hộ kinh doanh bán online. Ngưỡng 1 tỷ, sàn khấu trừ thuế, kê khai, hoàn thuế, hoá đơn, mẫu sổ TT 152. Có dẫn văn bản gốc.
+- [Sàn Shopee và TikTok Shop](https://book.sencaworks.com/cam-nang/san-thuong-mai/): Hướng dẫn cho người bán Shopee và TikTok Shop, đối chiếu trang trợ giúp chính thức của sàn, có ngày xem trang và đường dẫn gốc.
+- [Giá vốn, lãi thật, định giá](https://book.sencaworks.com/cam-nang/gia-von-lai-that/): Giá vốn hàng bán, lãi thật sau phí sàn và định giá cho người bán online. Ví dụ bằng số, công thức theo mẫu sổ Thông tư 152.
+- [Giá vốn hàng bán tính thế nào theo Thông tư 152 (sổ S2d)?](https://book.sencaworks.com/cam-nang/gia-von-lai-that/gia-von-hang-ban/): Công thức đơn giá xuất kho trong mẫu sổ S2d-HKD của Thông tư 152/2025, ví dụ từng bước với hai lần nhập giá khác nhau và khác biệt với cách bình quân sau mỗi lần nhập.
+- [Rút tiền từ Số dư TK Shopee về ngân hàng: các bước, hạn mức mỗi ngày và khi nhập sai tài khoản](https://book.sencaworks.com/cam-nang/san-thuong-mai/rut-tien-so-du-tk-shopee-ve-ngan-hang/): Cách rút tiền từ Số dư TK Shopee về tài khoản ngân hàng, hạn mức 300 triệu đồng mỗi ngày, thời gian 24 giờ, mã PIN 6 số và việc cần làm khi nhập sai tài khoản.
+- [Sàn đã khấu trừ thuế rồi, tôi còn phải làm gì? Ngưỡng 1 tỷ đồng nghĩa là gì?](https://book.sencaworks.com/cam-nang/ke-toan-thue/thue-san-khau-tru-va-nguong-1-ty/): Sàn khấu trừ 1% GTGT và 0,5% thuế thu nhập cho hàng hoá (0,35% nếu được giảm 30%). Cả năm từ 1 tỷ đồng trở xuống thì làm thủ tục hoàn. Trên 1 tỷ thì kê khai theo quý. Có ví dụ số.
+
+## Tin mới
+- [Tin mới](https://book.sencaworks.com/tin-moi/)
+
+## Thư viện văn bản
+- [Thư viện văn bản](https://book.sencaworks.com/van-ban/)
+- [Nghị định 398/2026/NĐ-CP: Quy định chi tiết Nghị quyết số 43/2026/QH16 về giảm thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp đối với cá nhân và doanh nghiệp](https://book.sencaworks.com/van-ban/nghi-dinh-398-2026-nd-cp/)
+- [Nghị quyết 43/2026/QH16: Về giảm thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp đối với cá nhân và doanh nghiệp](https://book.sencaworks.com/van-ban/nghi-quyet-43-2026-qh16/)
+- [Nghị định 252/2026/NĐ-CP: Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế](https://book.sencaworks.com/van-ban/nghi-dinh-252-2026-nd-cp/)
+- [Nghị định 254/2026/NĐ-CP: Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử](https://book.sencaworks.com/van-ban/nghi-dinh-254-2026-nd-cp/)
+- [Thông tư 91/2026/TT-BTC: Quy định một số điều của Luật Quản lý thuế và Nghị định số 254/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử](https://book.sencaworks.com/van-ban/thong-tu-91-2026-tt-btc/)
+- [Thông tư 50/2026/TT-BTC: Sửa đổi, bổ sung một số điều của Thông tư số 18/2026/TT-BTC ngày 05 tháng 3 năm 2026 của Bộ trưởng Bộ Tài chính quy định về hồ sơ, thủ tục quản lý thuế đối với hộ kinh doanh, cá nhân kinh doanh](https://book.sencaworks.com/van-ban/thong-tu-50-2026-tt-btc/)
+- [Nghị định 141/2026/NĐ-CP: Sửa đổi, bổ sung một số điều của Nghị định số 68/2026/NĐ-CP quy định về chính sách thuế và quản lý thuế đối với hộ kinh doanh, cá nhân kinh doanh và Nghị định số 320/2025/NĐ-CP quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp](https://book.sencaworks.com/van-ban/nghi-dinh-141-2026-nd-cp/)
+- [Nghị định 68/2026/NĐ-CP: Quy định về chính sách thuế và quản lý thuế đối với hộ kinh doanh, cá nhân kinh doanh](https://book.sencaworks.com/van-ban/nghi-dinh-68-2026-nd-cp/)
+- [Thông tư 18/2026/TT-BTC: Quy định về hồ sơ, thủ tục quản lý thuế đối với hộ kinh doanh, cá nhân kinh doanh](https://book.sencaworks.com/van-ban/thong-tu-18-2026-tt-btc/)
+- [Thông tư 152/2025/TT-BTC: Hướng dẫn kế toán cho các hộ kinh doanh, cá nhân kinh doanh](https://book.sencaworks.com/van-ban/thong-tu-152-2025-tt-btc/)
+- [Nghị định 320/2025/NĐ-CP: Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp](https://book.sencaworks.com/van-ban/nghi-dinh-320-2025-nd-cp/)
+- [Luật 108/2025/QH15: Luật Quản lý thuế](https://book.sencaworks.com/van-ban/luat-quan-ly-thue-108-2025-qh15/)
+- [Luật 109/2025/QH15: Luật Thuế thu nhập cá nhân](https://book.sencaworks.com/van-ban/luat-thue-thu-nhap-ca-nhan-109-2025-qh15/)
+- [Nghị định 117/2025/NĐ-CP: Quy định quản lý thuế đối với hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số của hộ, cá nhân](https://book.sencaworks.com/van-ban/nghi-dinh-117-2025-nd-cp/)
+- [Nghị định 122/2024/NĐ-CP: Sửa đổi, bổ sung một số điều của Nghị định số 14/2018/NĐ-CP ngày 23 tháng 01 năm 2018 của Chính phủ quy định chi tiết về hoạt động thương mại biên giới](https://book.sencaworks.com/van-ban/nghi-dinh-122-2024-nd-cp/)
+- [Nghị định 14/2018/NĐ-CP: Quy định chi tiết về hoạt động thương mại biên giới](https://book.sencaworks.com/van-ban/nghi-dinh-14-2018-nd-cp/)
+
+## Công cụ
+- [Công cụ miễn phí](https://book.sencaworks.com/cong-cu/)
+- [Máy tính: doanh thu của tôi thì phải làm gì?](https://book.sencaworks.com/thue/)
+- [Bán dưới 1 tỷ một năm: việc phải làm](https://book.sencaworks.com/thue/gioi-han-1-ty.html)
+- [Báo cho tôi khi hướng dẫn kê khai xong](https://book.sencaworks.com/thue/cho-ban-day-du.html)
+
+## Khác
+- [Bộ sổ ghi chép bán hàng](https://book.sencaworks.com/thue/so-ke-toan/)
+- [Trang chủ](https://book.sencaworks.com/)
+- [Liên hệ](https://book.sencaworks.com/lien-he.html)
