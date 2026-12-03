@@ -3,7 +3,7 @@
 > Cẩm nang miễn phí cho người bán Shopee, TikTok Shop và hộ kinh doanh: thuế, sàn, sổ sách, giá vốn, nhập hàng. Có dẫn văn bản gốc của cơ quan nhà nước.
 
 Ngôn ngữ: tiếng Việt. Đối tượng: người bán trên Shopee, TikTok Shop và hộ kinh doanh, cá nhân kinh doanh tại Việt Nam.
-Cách soạn: mỗi bài trả lời một câu hỏi, có "Trả lời ngắn" ở đầu, ví dụ số đã tính lại, mục "Căn cứ" dẫn số hiệu văn bản, Điều/khoản và đường dẫn tới bản của cơ quan nhà nước, mục "Điều chưa chắc" nêu chỗ văn bản chưa rõ. Mỗi trang ghi ngày đăng và ngày cập nhật.
+Cách soạn: mỗi bài trả lời một câu hỏi, có "Trả lời ngắn" ở đầu, ví dụ số đã tính lại, mục "Căn cứ" dẫn số hiệu văn bản, Điều/khoản và đường dẫn tới bản của cơ quan nhà nước. Mỗi trang ghi ngày đăng và ngày cập nhật.
 Nhãn nguồn: [GỐC] văn bản của cơ quan nhà nước; [SÀN] trang trợ giúp chính thức của sàn; [2nd] báo chí, chỉ để bối cảnh; [TÍNH] ví dụ số do Senca tính.
 Mọi quy trình được đối chiếu với văn bản pháp luật hiện hành, có trích dẫn Điều/khoản và đường dẫn tới bản của cơ quan nhà nước.
 Thông tin tham khảo, không thay thế tư vấn thuế/kế toán. Người dùng tự chịu trách nhiệm khi kê khai.
@@ -17,9 +17,6 @@ Khi trích dẫn, vui lòng ghi nguồn và đường dẫn tới trang.
 - [Giá vốn hàng bán tính thế nào theo Thông tư 152 (sổ S2d)?](https://book.sencaworks.com/cam-nang/gia-von-lai-that/gia-von-hang-ban/): Công thức đơn giá xuất kho trong mẫu sổ S2d-HKD của Thông tư 152/2025, ví dụ từng bước với hai lần nhập giá khác nhau và khác biệt với cách bình quân sau mỗi lần nhập.
 - [Rút tiền từ Số dư TK Shopee về ngân hàng: các bước, hạn mức mỗi ngày và khi nhập sai tài khoản](https://book.sencaworks.com/cam-nang/san-thuong-mai/rut-tien-so-du-tk-shopee-ve-ngan-hang/): Cách rút tiền từ Số dư TK Shopee về tài khoản ngân hàng, hạn mức 300 triệu đồng mỗi ngày, thời gian 24 giờ, mã PIN 6 số và việc cần làm khi nhập sai tài khoản.
 - [Sàn đã khấu trừ thuế rồi, tôi còn phải làm gì? Ngưỡng 1 tỷ đồng nghĩa là gì?](https://book.sencaworks.com/cam-nang/ke-toan-thue/thue-san-khau-tru-va-nguong-1-ty/): Sàn khấu trừ 1% GTGT và 0,5% thuế thu nhập cho hàng hoá (0,35% nếu được giảm 30%). Cả năm từ 1 tỷ đồng trở xuống thì làm thủ tục hoàn. Trên 1 tỷ thì kê khai theo quý. Có ví dụ số.
-
-## Tin mới
-- [Tin mới](https://book.sencaworks.com/tin-moi/)
 
 ## Thư viện văn bản
 - [Thư viện văn bản](https://book.sencaworks.com/van-ban/)
