@@ -18,6 +18,13 @@ Khi trích dẫn, vui lòng ghi nguồn và đường dẫn tới trang.
 - [Giá vốn hàng bán tính thế nào theo Thông tư 152 (sổ S2d)?](https://book.sencaworks.com/cam-nang/gia-von-lai-that/gia-von-hang-ban/): Công thức đơn giá xuất kho trong mẫu sổ S2d-HKD của Thông tư 152/2025, ví dụ từng bước với hai lần nhập giá khác nhau và khác biệt với cách bình quân sau mỗi lần nhập.
 - [Rút tiền từ Số dư TK Shopee về ngân hàng: các bước, hạn mức mỗi ngày và khi nhập sai tài khoản](https://book.sencaworks.com/cam-nang/san-thuong-mai/rut-tien-so-du-tk-shopee-ve-ngan-hang/): Cách rút tiền từ Số dư TK Shopee về tài khoản ngân hàng, hạn mức 300 triệu đồng mỗi ngày, thời gian 24 giờ, mã PIN 6 số và việc cần làm khi nhập sai tài khoản.
 
+## Tin mới
+- [Tin mới](https://book.sencaworks.com/tin-moi/)
+- [Giảm 30% thuế TNCN 2026–2027 khi doanh thu đến 10 tỷ](https://book.sencaworks.com/tin-moi/giam-30-thue-tncn-2026-2027-doanh-thu-den-10-ty/): Nghị quyết 43/2026/QH16 và Nghị định 398/2026 giảm 30% thuế TNCN từ kinh doanh kỳ tính thuế 2026, 2027 cho cá nhân cư trú (kể cả hộ kinh doanh) có doanh thu hằng năm không quá 10 tỷ đồng.
+- [NĐ 252/2026 thay NĐ 117/2025: sàn khấu trừ thuế của người bán](https://book.sencaworks.com/tin-moi/nghi-dinh-252-thay-nghi-dinh-117-tu-01-07-2026/): Từ 01/07/2026, Nghị định 252/2026 thay Nghị định 117/2025 về sàn khấu trừ thuế của người bán. Mức với hàng hoá phân loại đúng không đổi; khi sàn không phân loại được, TNCN tối đa tăng từ 2% lên 5%.
+- [NĐ 254/2026 về hoá đơn điện tử có hiệu lực từ 01/07/2026](https://book.sencaworks.com/tin-moi/nghi-dinh-254-hoa-don-dien-tu-hieu-luc-01-07-2026/): Hộ, cá nhân kinh doanh trên 1 tỷ bắt buộc dùng hoá đơn điện tử; từ 1 tỷ trở xuống đăng ký khi cần, trừ hộ bán tài sản thuộc diện đăng ký quyền sở hữu/sử dụng hoặc hộ rủi ro cao.
+- [Nghị định 417/2026: miễn thuế nhập khẩu đơn TMĐT đến 1 triệu](https://book.sencaworks.com/tin-moi/nghi-dinh-417-2026-mien-thue-nhap-khau-don-tmdt-den-1-trieu/): Từ 01/03/2027, hàng nhập qua sàn thương mại điện tử trị giá hải quan đến 1 triệu đồng mỗi đơn được miễn thuế nhập khẩu, tối đa 48 triệu đồng mỗi năm cho mỗi tổ chức, cá nhân mua hàng.
+
 ## Thư viện văn bản
 - [Thư viện văn bản](https://book.sencaworks.com/van-ban/)
 - [Nghị định 398/2026/NĐ-CP: Quy định chi tiết Nghị quyết số 43/2026/QH16 về giảm thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp đối với cá nhân và doanh nghiệp](https://book.sencaworks.com/van-ban/nghi-dinh-398-2026-nd-cp/)
