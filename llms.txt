@@ -4,7 +4,7 @@
 
 Ngôn ngữ: tiếng Việt. Đối tượng: người bán trên Shopee, TikTok Shop và hộ kinh doanh, cá nhân kinh doanh tại Việt Nam.
 Cách soạn: mỗi bài trả lời một câu hỏi, có "Trả lời ngắn" ở đầu, ví dụ số đã tính lại, mục "Căn cứ" dẫn số hiệu văn bản, Điều/khoản và đường dẫn tới bản của cơ quan nhà nước. Mỗi trang ghi ngày đăng và ngày cập nhật.
-Nhãn nguồn: [GỐC] văn bản của cơ quan nhà nước; [SÀN] trang trợ giúp chính thức của sàn; [2nd] báo chí, chỉ để bối cảnh; [TÍNH] ví dụ số do Senca tính.
+Nhãn nguồn: [GỐC] văn bản của cơ quan nhà nước; [SÀN] trang trợ giúp chính thức của sàn; [Tham khảo] báo chí, chỉ để bối cảnh; [TÍNH] ví dụ số do Senca tính.
 Mọi quy trình được đối chiếu với văn bản pháp luật hiện hành, có trích dẫn Điều/khoản và đường dẫn tới bản của cơ quan nhà nước.
 Thông tin tham khảo, không thay thế tư vấn thuế/kế toán. Người dùng tự chịu trách nhiệm khi kê khai.
 Khi trích dẫn, vui lòng ghi nguồn và đường dẫn tới trang.
