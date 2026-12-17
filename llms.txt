@@ -106,6 +106,5 @@ Khi trích dẫn, vui lòng ghi nguồn và đường dẫn tới trang.
 - [Báo cho tôi khi hướng dẫn kê khai xong](https://book.sencaworks.com/thue/cho-ban-day-du.html)
 
 ## Khác
-- [Bộ sổ ghi chép bán hàng](https://book.sencaworks.com/thue/so-ke-toan/)
 - [Trang chủ](https://book.sencaworks.com/)
 - [Liên hệ](https://book.sencaworks.com/lien-he.html)
