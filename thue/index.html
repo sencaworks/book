@@ -91,7 +91,7 @@ function render(o){
   var h='<h2>Kết quả</h2><p><span class="badge '+(b.c==="ok"?"":"warn")+'">'+b.n+'</span> &nbsp; Tổng tiền bán: <b>'+fmt(o.total)+'</b></p>',lead,inv='';
   if(o.total<=T){
     lead="Bạn chưa phải nộp thuế giá trị gia tăng và thuế thu nhập cá nhân. Nhưng bạn phải báo doanh thu cho cơ quan thuế trước 31/01 năm sau. Với năm 2026 là 31/01/2027. Mẫu dùng là 01/TKN-CNKD.";
-    inv='<p><b>Hoá đơn:</b> Doanh thu năm từ 1 tỷ trở xuống: không bắt buộc dùng hoá đơn điện tử (Nghị định 254/2026 Điều 6 khoản 1 điểm d; Nghị định 68/2026 Điều 8 khoản 5 điểm b, sửa bởi Nghị định 141/2026). Hộ đáp ứng điều kiện và có nhu cầu thì đăng ký hoá đơn điện tử có mã hoặc từ máy tính tiền; đã đăng ký thì phải lập hoá đơn cho mọi đơn bán.</p><p class="small">Tra hiệu lực trên vbpl.vn ngày 17/12/2026: Nghị định 254/2026 và Nghị định 141/2026 còn hiệu lực; Nghị định 68/2026 hết hiệu lực một phần (được sửa bởi Nghị định 141/2026).</p>';
+    inv='<p><b>Hoá đơn:</b> Doanh thu năm từ 1 tỷ trở xuống: không bắt buộc dùng hoá đơn điện tử (Nghị định 254/2026 Điều 6 khoản 1 điểm d; Nghị định 68/2026 Điều 8 khoản 5 điểm b, sửa bởi Nghị định 141/2026). Hộ đáp ứng điều kiện và có nhu cầu thì đăng ký hoá đơn điện tử có mã hoặc từ máy tính tiền; đã đăng ký thì phải lập hoá đơn cho mọi đơn bán.</p><p class="small">Tra hiệu lực trên vbpl.vn ngày 18/12/2026: Nghị định 254/2026 và Nghị định 141/2026 còn hiệu lực; Nghị định 68/2026 hết hiệu lực một phần (được sửa bởi Nghị định 141/2026).</p>';
   }else if(o.total<=R.tier_vnd.tncn_b_15_to){
     lead="Bạn phải nộp thuế và khai theo quý, hạn là ngày cuối của tháng đầu quý sau. Bạn phải dùng hoá đơn điện tử. Mẫu tờ khai là 01/CNKD.";
   }else if(o.total<=R.tier_vnd.monthly_gtgt_above){
